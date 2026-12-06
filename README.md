@@ -21,7 +21,7 @@ Keine Bearbeitung, keine Annotationen, keine Cloud, kein KI-Kram.
 - **Hilfe in der App**: Ein eigenes Hilfe-Fenster erklärt Lesen, Navigieren, Zoomen, Suche, Lesemodus und alle Tastenkürzel. Erreichbar über **Hilfe → pdf-dodo Hilfe** (⌘?) oder das Fragezeichen in der Bedienleiste.
 - **Deutsch und Englisch**: Die Oberfläche und die Hilfe liegen in beiden Sprachen bei. Die Sprache folgt der App-Sprache in macOS (Systemeinstellungen → Allgemein → Sprache & Region → Programme).
 - **Drucken** (⌘P): der Druckdialog von macOS mit Vorschau, Seitenbereich, Papierformat, Ausrichtung und Skalierung. Große Seiten werden auf das Papier verkleinert; verbietet ein geschütztes PDF den Druck, bleibt es bei einem Hinweis.
-- **Nur Lesen**: Es gibt keinen Speichern-Befehl, keine Kommentar-, Markier- oder Formularwerkzeuge; Formularfelder werden angezeigt, lassen sich aber nicht ausfüllen. Das Kontextmenü bietet nur Kopieren und Alles auswählen. Prüfbericht zur Datensicherheit: `Docs/Reports/2026-12-Datensicherheit.md`.
+- **Nur Lesen**: Es gibt keinen Speichern-Befehl, keine Kommentar-, Markier- oder Formularwerkzeuge; Formularfelder werden angezeigt, lassen sich aber nicht ausfüllen. Das Kontextmenü bietet nur Kopieren und Alles auswählen.
 
 ![Doppelseite mit Titelblatt](Docs/doppelseite.png)
 
@@ -94,61 +94,12 @@ Scripts/install.sh                           # baut Release und installiert nach
 Scripts/install.sh .build/dist/pdf-dodo.app  # installiert eine fertige App, z. B. die beglaubigte
 ```
 
-### Weitergabe (Developer ID, Beglaubigung)
-
-```bash
-WEB_DIR="<lokale Kopie der Website>/pdf-dodo" Scripts/release.sh
-```
-
-Das Skript baut die Release-Version, kopiert sie nach `.build/dist/` (`DIST_DIR` überschreibbar), signiert dort von
-innen nach außen mit „Developer ID Application“ (auch die Helfer in `Sparkle.framework`), lässt die App von Apple
-beglaubigen, heftet den Beleg an, prüft mit `spctl` und legt `pdf-dodo-<Version>-<Build>.zip` ab. Zertifikat und
-Notar-Profil `notary` liegen im Schlüsselbund, nicht im Projekt. `SKIP_NOTARIZE=1` signiert nur (zum Probieren).
-
-### Kostenlose Abgabe und Lizenzen
-
-pdf-dodo wird kostenlos abgegeben, ohne Registrierung, ohne Spenden-Knopf und ohne Nutzungsstatistik (Gründe in
-`Docs/ARCHITEKTUR.md`). Der Hinweis steht unter „Über pdf-dodo“, in den Einstellungen, in der Hilfe und auf der
-Website; dort stehen auch die Nutzungsbedingungen. Der Quelltext steht unter der MIT-Lizenz (`LICENSE`).
-
-Die Lizenz von Sparkle verlangt, dass ihr Text der App beiliegt: `App/Resources/Lizenz-Sparkle.txt` ist die Datei
-`LICENSE` aus dem Sparkle-Paket und erscheint unter Hilfe ▸ Lizenzen. Wechselt die Sparkle-Version, die Datei neu
-kopieren: `cp .build/xcode/SourcePackages/checkouts/Sparkle/LICENSE App/Resources/Lizenz-Sparkle.txt`.
-
-### GitHub-Release
-
-Nach jeder Veröffentlichung, sobald alles committet und gepusht ist: `Scripts/github-release.sh` (Tag
-`v<Version>-<Build>`, Release mit dem beglaubigten ZIP, Text aus dem deutschen Teil von `Docs/NEUERUNGEN.html`).
-
-### Updates (Sparkle)
-
-Für den Direktvertrieb ist der Updater [Sparkle](https://sparkle-project.org) eingebaut: Menü „pdf-dodo“ ▸ „Nach
-Updates suchen …“ und in den Einstellungen (⌘,) der Abschnitt „Aktualisierung“. Die Versionsliste liegt unter
-`https://fu-sion.info/pdf-dodo/updates/appcast.xml` (`SPARKLE_FEED_URL` in `project.yml`); diese Adresse steckt in jeder
-ausgelieferten App und darf sich nicht mehr ändern. Ein Systemprofil wird nicht gesendet; ob regelmäßig gesucht wird,
-fragt Sparkle beim zweiten Start. Der öffentliche Update-Schlüssel (`SPARKLE_PUBLIC_KEY`) steht in `project.yml`; der
-private liegt nur im Schlüsselbund und gilt für alle Apps.
-
-`Scripts/release.sh` legt das ZIP zusätzlich nach `.build/dist/updates/` und schreibt dort `appcast.xml`. Mit `WEB_DIR`
-kopiert es die Update-Dateien in die lokale Kopie der Website und setzt auf den Seiten Download-Link und Version.
-Das Skript lädt nichts hoch; Hochladen, Prüfen und Sichern der Website folgen danach (`CLAUDE.md`, „Website“).
-Die Hinweise im Update-Fenster stehen in `Docs/NEUERUNGEN.html` (deutsch und englisch,
-neueste oben); `generate_appcast` behält nur die drei neuesten Einträge.
-
-Probelauf ohne Netz: `SKIP_NOTARIZE=1 DIST_DIR=/tmp/pdf-probe SPARKLE_FEED_URL=http://localhost:8765/appcast.xml
-Scripts/release.sh`, den Ordner `updates/` mit `python3 -m http.server 8765` ausliefern und in der App nach Updates
-suchen. Danach die `SU…`-Einträge aus den Einstellungen der App entfernen (`defaults read de.vanradecke.pdf-dodo`).
-
-### Projekt neu erzeugen
-
-Die `.xcodeproj` wird aus `project.yml` erzeugt (`xcodegen generate`) und ist im Repository.
-
 ### Tests
 
 Die Logik ohne Oberfläche liegt im Swift-Paket `PdfDodoKit` (Bibliothek `PdfDodoCore`) und wird mit `swift test`
 geprüft: Seitenlogik (Einzelseite/Doppelseite/Titelblatt), Zoom-Berechnung, zuletzt geöffnete Dokumente und
 Lesepositionen, Tabs sowie die Fehlerfälle der Datensicherheit (beschädigte Einträge, Formularfelder, beschädigte und
-verschlüsselte PDFs bleiben unverändert). Stand 03.12.2026: 40 Tests.
+verschlüsselte PDFs bleiben unverändert).
 
 ```bash
 swift test
@@ -193,12 +144,12 @@ App/
   Resources/             Icon, Strings (de/en), Lizenz-Sparkle.txt
 Sources/PdfDodoCore/     Reine Logik ohne UI (Swift-Paket, testbar)
 Tests/PdfDodoCoreTests/  Unit-Tests
-Scripts/                 Build-Nummer, Icon, Installation, Weitergabe, GitHub-Release, Test-PDF
-Docs/                    Screenshots, Aufbau (ARCHITEKTUR.md), Hinweise zur Version (NEUERUNGEN.html)
+Scripts/                 Build-Nummer, Icon, Installation, Test-PDF
+Docs/                    Screenshots
 Samples/                 Testdokument
 ```
 
-Die eigentliche Darstellung übernimmt **PDFKit** (`PDFView`). Darüber liegt eine dünne SwiftUI-Schicht für Bedienung, Seitenleiste, Suche und Lesemodus. Die Seitenlogik (welche Seiten gehören zusammen, wie blättert man weiter) liegt bewusst in `PdfDodoCore` und ist unabhängig von PDFKit getestet. Entscheidungen: `Docs/ARCHITEKTUR.md`.
+Die eigentliche Darstellung übernimmt **PDFKit** (`PDFView`). Darüber liegt eine dünne SwiftUI-Schicht für Bedienung, Seitenleiste, Suche und Lesemodus. Die Seitenlogik (welche Seiten gehören zusammen, wie blättert man weiter) liegt bewusst in `PdfDodoCore` und ist unabhängig von PDFKit getestet.
 
 ## Bewusste Grenzen
 
@@ -209,7 +160,8 @@ Die eigentliche Darstellung übernimmt **PDFKit** (`PDFView`). Darüber liegt ei
 
 ## Lizenz
 
-© 2026 Stephan van Radecke. pdf-dodo ist kostenlos und Open Source unter der MIT-Lizenz (siehe `LICENSE`);
-Nutzung, Änderung und Weitergabe sind nach dieser Lizenz erlaubt. Fremde Software: `THIRD-PARTY-NOTICES.md`. Download, Hilfe, Datenschutz und
-Nutzungsbedingungen: https://fu-sion.info/pdf-dodo/. Enthaltene freie Software (Sparkle): Hilfe ▸ Lizenzen.
+© 2026 Stephan van Radecke. pdf-dodo ist kostenlos und Open Source unter der MIT-Lizenz (siehe [`LICENSE`](LICENSE));
+Nutzung, Änderung und Weitergabe sind nach dieser Lizenz erlaubt. Fremde Software (Sparkle für die Suche nach Updates):
+[`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md). Download, Hilfe und Datenschutz: https://fu-sion.info/pdf-dodo/.
+
 Der Dodo ist ausgestorben, das Lesen nicht.
