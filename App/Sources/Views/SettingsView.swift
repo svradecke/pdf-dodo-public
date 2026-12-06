@@ -53,6 +53,8 @@ struct SettingsView: View {
                                  "Free software, open source under the MIT License (use, modification and redistribution are permitted under that license). Terms of use: fu-sion.info/pdf-dodo/en. Licenses: menu “Help” ▸ “Licenses”."))
                     .font(.caption)
                     .foregroundStyle(.secondary)
+                Link(L("Quelltext auf GitHub", "Source code on GitHub"), destination: AppInfo.sourceURL)
+                    .font(.caption)
             }
 
             Section {

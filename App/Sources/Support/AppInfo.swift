@@ -10,6 +10,9 @@ enum AppInfo {
     /// „pdf-dodo 1.2 (Build 16) · © 2026 …“
     static var line: String { "\(name) \(version) (Build \(build)) · \(copyright)" }
 
+    /// Quelltext (Open Source, MIT).
+    static let sourceURL = URL(string: "https://github.com/svradecke/pdf-dodo-public")!
+
     /// Seite mit Download, Hilfe, Datenschutz und Nutzungsbedingungen.
     static var website: URL { URL(string: L("https://fu-sion.info/pdf-dodo/", "https://fu-sion.info/pdf-dodo/en/"))! }
 
@@ -29,6 +32,10 @@ enum AppInfo {
         link[.link] = website
         credits.append(NSAttributedString(string: website.absoluteString.replacingOccurrences(of: "https://", with: ""),
                                           attributes: link))
+        credits.append(NSAttributedString(string: L("\nQuelltext auf GitHub: ", "\nSource code on GitHub: "), attributes: base))
+        var sourceLink = base
+        sourceLink[.link] = sourceURL
+        credits.append(NSAttributedString(string: "github.com/svradecke/pdf-dodo-public", attributes: sourceLink))
         credits.append(NSAttributedString(
             string: L("\nLizenzen enthaltener Software: Menü „Hilfe“ ▸ „Lizenzen“.",
                       "\nLicenses of included software: menu “Help” ▸ “Licenses”."), attributes: base))

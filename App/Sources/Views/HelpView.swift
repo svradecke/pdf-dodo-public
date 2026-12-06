@@ -143,7 +143,7 @@ struct HelpView: View {
 
                       pdf-dodo ist kostenlos und Open Source unter der MIT-Lizenz; Nutzung, Änderung und Weitergabe sind nach dieser \
                       Lizenz erlaubt. Die Nutzungsbedingungen stehen auf fu-sion.info/pdf-dodo. Die \
-                      Lizenzen der enthaltenen freien Software stehen im Menü „Hilfe“ unter „Lizenzen“.
+                      Lizenzen der enthaltenen freien Software stehen im Menü „Hilfe“ unter „Lizenzen“. Quelltext auf GitHub: github.com/svradecke/pdf-dodo-public
 
                       Hilfe und Kontakt: fu-sion.info/pdf-dodo · info@fu-sion.info
                       """,
@@ -153,7 +153,7 @@ struct HelpView: View {
 
                       pdf-dodo is free of charge and open source under the MIT License; use, modification and redistribution are \
                       permitted under that license. The terms of use are at fu-sion.info/pdf-dodo/en. The licenses of \
-                      the included free software are in the “Help” menu under “Licenses”.
+                      the included free software are in the “Help” menu under “Licenses”. Source code on GitHub: github.com/svradecke/pdf-dodo-public
 
                       Help and contact: fu-sion.info/pdf-dodo/en · info@fu-sion.info
                       """))
