@@ -1,0 +1,88 @@
+# XcodeGen-Projektbeschreibung. Das Xcode-Projekt wird daraus erzeugt:  xcodegen generate
+name: pdf-dodo
+options:
+  bundleIdPrefix: de.vanradecke
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+packages:
+  PdfDodoKit:
+    path: .
+  # Eingebauter Updater für den Direktvertrieb (Docs/ARCHITEKTUR.md, „Aktualisierung über Sparkle“).
+  # Einziges fremdes Paket, nur am App-Ziel; PdfDodoCore und die Tests bleiben frei davon.
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    from: "2.6.0"
+targets:
+  pdf-dodo:
+    type: application
+    platform: macOS
+    sources:
+      - App/Sources
+      - App/Resources
+    dependencies:
+      - package: PdfDodoKit
+        product: PdfDodoCore
+      - package: Sparkle
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: pdf-dodo
+        # Deutsch und Englisch – damit auch die Systemmenüs der Sprache des Nutzers folgen.
+        CFBundleDevelopmentRegion: de
+        CFBundleLocalizations: [de, en]
+        CFBundleShortVersionString: "1.4"
+        # Platzhalter: Die echte Build-Nummer setzt Scripts/set-build-number.sh bei jedem Build (zählt um eins hoch).
+        CFBundleVersion: "1"
+        LSApplicationCategoryType: public.app-category.productivity
+        NSHumanReadableCopyright: "© 2026 Stephan van Radecke"
+        NSSupportsAutomaticTermination: true
+        NSSupportsSuddenTermination: true
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: PDF-Dokument
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [com.adobe.pdf]
+        # Updater: Adresse der Versionsliste und öffentlicher Schlüssel, mit dem die App Updates prüft (unten gesetzt).
+        SUFeedURL: $(SPARKLE_FEED_URL)
+        SUPublicEDKey: $(SPARKLE_PUBLIC_KEY)
+    postBuildScripts:
+      - name: Build-Nummer setzen
+        script: '"${SRCROOT}/Scripts/set-build-number.sh"'
+        basedOnDependencyAnalysis: false
+        # Als Eingabe angegeben, damit das Skript sicher erst läuft, nachdem Xcode die Info.plist geschrieben hat.
+        inputFiles:
+          - $(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)
+    settings:
+      base:
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        PRODUCT_BUNDLE_IDENTIFIER: de.vanradecke.pdf-dodo
+        PRODUCT_NAME: pdf-dodo
+        SWIFT_VERSION: "5.0"
+        SWIFT_STRICT_CONCURRENCY: minimal
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        # Lokal signieren; ohne App-Sandbox (Direktvertrieb, keine App-Store-Fassung).
+        CODE_SIGN_STYLE: Automatic
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        ENABLE_APP_SANDBOX: NO
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        COMBINE_HIDPI_IMAGES: YES
+        # Nur Apple Silicon; Intel-Macs werden nicht unterstützt.
+        ARCHS: arm64
+        # Sparkle: Adresse der Versionsliste. Sie steckt fest in jeder ausgelieferten App – nicht mehr ändern.
+        # Ist sie leer, bleibt der Updater in der App ausgeschaltet.
+        # Der öffentliche Schlüssel ist kein Geheimnis; der private liegt nur im Schlüsselbund (derselbe für alle Apps).
+        SPARKLE_FEED_URL: "https://fu-sion.info/pdf-dodo/updates/appcast.xml"
+        SPARKLE_PUBLIC_KEY: "esjtkmxUZ3YnyRv6KWrda+icU9RIM2E7+U6ntaYRPXw="
+schemes:
+  pdf-dodo:
+    build:
+      targets:
+        pdf-dodo: all
+    run:
+      config: Debug
+    archive:
+      config: Release

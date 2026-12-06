@@ -1,0 +1,579 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		074056321FF9C15376019E38 /* HelpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB73024A18D22510C6DC1635 /* HelpView.swift */; };
+		1127FFF31744D731230CE853 /* PdfDodoCore in Frameworks */ = {isa = PBXBuildFile; productRef = EDC107EF516DD4704AB77A89 /* PdfDodoCore */; };
+		14B89F635F44DE013D4743CD /* PdfDodoCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D8EA04F1945C3674DAB5EA8 /* PdfDodoCommands.swift */; };
+		1C68CCA9D424B0C95E0839A3 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77FF8F1588A3992CF0A1BFE1 /* AppInfo.swift */; };
+		336ECF5E7F5E7D0095D3ED75 /* PdfDodoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B084AA5F62DF518E50C70736 /* PdfDodoApp.swift */; };
+		33C83E7B8136DA7F6D1E3263 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = BA46169C28F7BE40F514515E /* Localizable.strings */; };
+		3783B310D7EC03D972DAEBA0 /* TabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2752A32FBB1D82CEAAEA8694 /* TabBar.swift */; };
+		42F93823294C657C459AA9B8 /* DropTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F220B71815C6722AEFC5F2C8 /* DropTarget.swift */; };
+		46ED329DE7F614536BF984A8 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34283ECFA4769C5474A1A2FC /* AppDelegate.swift */; };
+		485AEAC115B78EF3697770FD /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7799D9AC90B1107F40C1E289 /* L10n.swift */; };
+		5E88BAA141210B24BA65B724 /* ReadingHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB43A1DAFACB63CF7B57B25 /* ReadingHUD.swift */; };
+		65AAD85F58D24E018B475FDE /* Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCB9360329FCE6D58E757525 /* Sheets.swift */; };
+		76FE7BEFB66B5594D2191E03 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 540FDCB1F0A572F020878166 /* SidebarView.swift */; };
+		8C8901427F058F86FF756D4F /* Types.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96BB81549E369FAABA60302D /* Types.swift */; };
+		92F6071D00E9282D0B97653D /* Updater.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10A9935949C5471C7D8FF0E /* Updater.swift */; };
+		9579AE4D66A747D5D26C53C4 /* PDFViewAdapter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B89430E481EC0C7DA29C4E50 /* PDFViewAdapter.swift */; };
+		95E0D5BC016E39893243D893 /* WindowRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0010064A2C8308FEDD391E /* WindowRegistry.swift */; };
+		96251354BFE74D7FB9C340FE /* SearchBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CDF9FEB3D67947C891AF4B8 /* SearchBar.swift */; };
+		9ABD1032CC7AC092FAA4F879 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D2F343BECAAB402E6FE25D5 /* RootView.swift */; };
+		9B1860858424285F685175F4 /* Lizenz-Sparkle.txt in Resources */ = {isa = PBXBuildFile; fileRef = ED2F55CB9AA454329FB0105B /* Lizenz-Sparkle.txt */; };
+		9B9D171CED452A1B46922715 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97E143F1FC21FFB5F98EDBE6 /* WelcomeView.swift */; };
+		AA7FA0120086FF556466C91F /* ReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7D24C2C415680465603FC09 /* ReaderView.swift */; };
+		B3F16EC069FE53FCB35404B3 /* LicensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A71D8FAF8D3F3A7B0043B03 /* LicensesView.swift */; };
+		B697CE7D09639C1D64F7CF15 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37920FDAE3279BC814593C45 /* SettingsView.swift */; };
+		B866B7CB4E54777445AB7EEC /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = AFD29439CC5CF2B88F7285C8 /* Sparkle */; };
+		F040AC73ABB567FF884200BD /* ControlBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEEAE8C2F572CF23D4879A92 /* ControlBar.swift */; };
+		F261FA24350E0553FA610FAF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 25EF01BD8103C8A713EEFC85 /* Assets.xcassets */; };
+		F643F503EBC776D50206D2BA /* ReaderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B430DE628AB8DDF0F9830AE7 /* ReaderModel.swift */; };
+		F855D66A17628774C3B76224 /* TabsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32BDD9BA56CDF35A530D6749 /* TabsModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0D2F343BECAAB402E6FE25D5 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		25EF01BD8103C8A713EEFC85 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2752A32FBB1D82CEAAEA8694 /* TabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBar.swift; sourceTree = "<group>"; };
+		32BDD9BA56CDF35A530D6749 /* TabsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabsModel.swift; sourceTree = "<group>"; };
+		34283ECFA4769C5474A1A2FC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		37920FDAE3279BC814593C45 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3D8EA04F1945C3674DAB5EA8 /* PdfDodoCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PdfDodoCommands.swift; sourceTree = "<group>"; };
+		540FDCB1F0A572F020878166 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		55CCEC21EA0F0783E5534DF9 /* pdf-dodo */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "pdf-dodo"; path = .; sourceTree = SOURCE_ROOT; };
+		606352043EF6D81A5AC06963 /* pdf-dodo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "pdf-dodo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7799D9AC90B1107F40C1E289 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		77FF8F1588A3992CF0A1BFE1 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
+		7A71D8FAF8D3F3A7B0043B03 /* LicensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicensesView.swift; sourceTree = "<group>"; };
+		7CDF9FEB3D67947C891AF4B8 /* SearchBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBar.swift; sourceTree = "<group>"; };
+		96BB81549E369FAABA60302D /* Types.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Types.swift; sourceTree = "<group>"; };
+		97E143F1FC21FFB5F98EDBE6 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		9BB43A1DAFACB63CF7B57B25 /* ReadingHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingHUD.swift; sourceTree = "<group>"; };
+		AD0010064A2C8308FEDD391E /* WindowRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowRegistry.swift; sourceTree = "<group>"; };
+		B084AA5F62DF518E50C70736 /* PdfDodoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PdfDodoApp.swift; sourceTree = "<group>"; };
+		B430DE628AB8DDF0F9830AE7 /* ReaderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderModel.swift; sourceTree = "<group>"; };
+		B89430E481EC0C7DA29C4E50 /* PDFViewAdapter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFViewAdapter.swift; sourceTree = "<group>"; };
+		C67C99AF276610CF4FF2D699 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		DB73024A18D22510C6DC1635 /* HelpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpView.swift; sourceTree = "<group>"; };
+		E10A9935949C5471C7D8FF0E /* Updater.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Updater.swift; sourceTree = "<group>"; };
+		E7D24C2C415680465603FC09 /* ReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderView.swift; sourceTree = "<group>"; };
+		ED2F55CB9AA454329FB0105B /* Lizenz-Sparkle.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Lizenz-Sparkle.txt"; sourceTree = "<group>"; };
+		EEEAE8C2F572CF23D4879A92 /* ControlBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlBar.swift; sourceTree = "<group>"; };
+		F220B71815C6722AEFC5F2C8 /* DropTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropTarget.swift; sourceTree = "<group>"; };
+		FCB9360329FCE6D58E757525 /* Sheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sheets.swift; sourceTree = "<group>"; };
+		FF06159A423A5F104C15C627 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/Localizable.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		60AD0E80BFDB68B4FD98D16B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1127FFF31744D731230CE853 /* PdfDodoCore in Frameworks */,
+				B866B7CB4E54777445AB7EEC /* Sparkle in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		28BA113C8D8FEAF9CBBEF764 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				25EF01BD8103C8A713EEFC85 /* Assets.xcassets */,
+				ED2F55CB9AA454329FB0105B /* Lizenz-Sparkle.txt */,
+				BA46169C28F7BE40F514515E /* Localizable.strings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5041D1B5D6E8DE1831B705CA /* PDF */ = {
+			isa = PBXGroup;
+			children = (
+				B89430E481EC0C7DA29C4E50 /* PDFViewAdapter.swift */,
+			);
+			path = PDF;
+			sourceTree = "<group>";
+		};
+		6A56858B7DC0AC38EC2B8BC8 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B6FEF0220ABFF299ADFE1594 /* App */,
+				9D22105DA22497CA71517243 /* Model */,
+				5041D1B5D6E8DE1831B705CA /* PDF */,
+				C38102914F2D43499663B2AA /* Support */,
+				E1595BA97444386A87F7144B /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		76B39D49F9D74029328125C0 = {
+			isa = PBXGroup;
+			children = (
+				CA4DA894E4927409D0D9E2A2 /* App */,
+				F2A7FC8E141AC2FE5669AD1D /* Packages */,
+				D5016C100155936696D8A6FA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9D22105DA22497CA71517243 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				B430DE628AB8DDF0F9830AE7 /* ReaderModel.swift */,
+				32BDD9BA56CDF35A530D6749 /* TabsModel.swift */,
+				96BB81549E369FAABA60302D /* Types.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B6FEF0220ABFF299ADFE1594 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				34283ECFA4769C5474A1A2FC /* AppDelegate.swift */,
+				B084AA5F62DF518E50C70736 /* PdfDodoApp.swift */,
+				3D8EA04F1945C3674DAB5EA8 /* PdfDodoCommands.swift */,
+				AD0010064A2C8308FEDD391E /* WindowRegistry.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C38102914F2D43499663B2AA /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				77FF8F1588A3992CF0A1BFE1 /* AppInfo.swift */,
+				7799D9AC90B1107F40C1E289 /* L10n.swift */,
+				E10A9935949C5471C7D8FF0E /* Updater.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		CA4DA894E4927409D0D9E2A2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				28BA113C8D8FEAF9CBBEF764 /* Resources */,
+				6A56858B7DC0AC38EC2B8BC8 /* Sources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D5016C100155936696D8A6FA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				606352043EF6D81A5AC06963 /* pdf-dodo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E1595BA97444386A87F7144B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EEEAE8C2F572CF23D4879A92 /* ControlBar.swift */,
+				F220B71815C6722AEFC5F2C8 /* DropTarget.swift */,
+				DB73024A18D22510C6DC1635 /* HelpView.swift */,
+				7A71D8FAF8D3F3A7B0043B03 /* LicensesView.swift */,
+				E7D24C2C415680465603FC09 /* ReaderView.swift */,
+				9BB43A1DAFACB63CF7B57B25 /* ReadingHUD.swift */,
+				0D2F343BECAAB402E6FE25D5 /* RootView.swift */,
+				7CDF9FEB3D67947C891AF4B8 /* SearchBar.swift */,
+				37920FDAE3279BC814593C45 /* SettingsView.swift */,
+				FCB9360329FCE6D58E757525 /* Sheets.swift */,
+				540FDCB1F0A572F020878166 /* SidebarView.swift */,
+				2752A32FBB1D82CEAAEA8694 /* TabBar.swift */,
+				97E143F1FC21FFB5F98EDBE6 /* WelcomeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F2A7FC8E141AC2FE5669AD1D /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				55CCEC21EA0F0783E5534DF9 /* pdf-dodo */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		49F5E136DB3896A51A5CDFD1 /* pdf-dodo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 40B7EA720655DBAFAEAAF898 /* Build configuration list for PBXNativeTarget "pdf-dodo" */;
+			buildPhases = (
+				A49F810A5377B46A7155422F /* Sources */,
+				22CD90A0C01A15589514A2EA /* Resources */,
+				60AD0E80BFDB68B4FD98D16B /* Frameworks */,
+				72A3D25B88E9F63170B0D9BA /* Build-Nummer setzen */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "pdf-dodo";
+			packageProductDependencies = (
+				EDC107EF516DD4704AB77A89 /* PdfDodoCore */,
+				AFD29439CC5CF2B88F7285C8 /* Sparkle */,
+			);
+			productName = "pdf-dodo";
+			productReference = 606352043EF6D81A5AC06963 /* pdf-dodo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6997B93D1E39E9580AA7BB22 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					49F5E136DB3896A51A5CDFD1 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C68F367138F8A8B226819626 /* Build configuration list for PBXProject "pdf-dodo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+			);
+			mainGroup = 76B39D49F9D74029328125C0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3D8BCAFC632DE25091BF4C43 /* XCRemoteSwiftPackageReference "Sparkle" */,
+				4B308CDE4425964ABBA213D1 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D5016C100155936696D8A6FA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				49F5E136DB3896A51A5CDFD1 /* pdf-dodo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		22CD90A0C01A15589514A2EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F261FA24350E0553FA610FAF /* Assets.xcassets in Resources */,
+				9B1860858424285F685175F4 /* Lizenz-Sparkle.txt in Resources */,
+				33C83E7B8136DA7F6D1E3263 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		72A3D25B88E9F63170B0D9BA /* Build-Nummer setzen */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(TARGET_BUILD_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Build-Nummer setzen";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Scripts/set-build-number.sh\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A49F810A5377B46A7155422F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46ED329DE7F614536BF984A8 /* AppDelegate.swift in Sources */,
+				1C68CCA9D424B0C95E0839A3 /* AppInfo.swift in Sources */,
+				F040AC73ABB567FF884200BD /* ControlBar.swift in Sources */,
+				42F93823294C657C459AA9B8 /* DropTarget.swift in Sources */,
+				074056321FF9C15376019E38 /* HelpView.swift in Sources */,
+				485AEAC115B78EF3697770FD /* L10n.swift in Sources */,
+				B3F16EC069FE53FCB35404B3 /* LicensesView.swift in Sources */,
+				9579AE4D66A747D5D26C53C4 /* PDFViewAdapter.swift in Sources */,
+				336ECF5E7F5E7D0095D3ED75 /* PdfDodoApp.swift in Sources */,
+				14B89F635F44DE013D4743CD /* PdfDodoCommands.swift in Sources */,
+				F643F503EBC776D50206D2BA /* ReaderModel.swift in Sources */,
+				AA7FA0120086FF556466C91F /* ReaderView.swift in Sources */,
+				5E88BAA141210B24BA65B724 /* ReadingHUD.swift in Sources */,
+				9ABD1032CC7AC092FAA4F879 /* RootView.swift in Sources */,
+				96251354BFE74D7FB9C340FE /* SearchBar.swift in Sources */,
+				B697CE7D09639C1D64F7CF15 /* SettingsView.swift in Sources */,
+				65AAD85F58D24E018B475FDE /* Sheets.swift in Sources */,
+				76FE7BEFB66B5594D2191E03 /* SidebarView.swift in Sources */,
+				3783B310D7EC03D972DAEBA0 /* TabBar.swift in Sources */,
+				F855D66A17628774C3B76224 /* TabsModel.swift in Sources */,
+				8C8901427F058F86FF756D4F /* Types.swift in Sources */,
+				92F6071D00E9282D0B97653D /* Updater.swift in Sources */,
+				9B9D171CED452A1B46922715 /* WelcomeView.swift in Sources */,
+				95E0D5BC016E39893243D893 /* WindowRegistry.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		BA46169C28F7BE40F514515E /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FF06159A423A5F104C15C627 /* de */,
+				C67C99AF276610CF4FF2D699 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		267132243BC49D9A0842606D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "de.vanradecke.pdf-dodo";
+				PRODUCT_NAME = "pdf-dodo";
+				SDKROOT = macosx;
+				SPARKLE_FEED_URL = "https://fu-sion.info/pdf-dodo/updates/appcast.xml";
+				SPARKLE_PUBLIC_KEY = "esjtkmxUZ3YnyRv6KWrda+icU9RIM2E7+U6ntaYRPXw=";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		99B1B8AFF0BE094F3B7B63E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		CB0427CD349CAAC11DF5E907 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D733A39B73BEA11292EEA297 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "de.vanradecke.pdf-dodo";
+				PRODUCT_NAME = "pdf-dodo";
+				SDKROOT = macosx;
+				SPARKLE_FEED_URL = "https://fu-sion.info/pdf-dodo/updates/appcast.xml";
+				SPARKLE_PUBLIC_KEY = "esjtkmxUZ3YnyRv6KWrda+icU9RIM2E7+U6ntaYRPXw=";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		40B7EA720655DBAFAEAAF898 /* Build configuration list for PBXNativeTarget "pdf-dodo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				267132243BC49D9A0842606D /* Debug */,
+				D733A39B73BEA11292EEA297 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C68F367138F8A8B226819626 /* Build configuration list for PBXProject "pdf-dodo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				99B1B8AFF0BE094F3B7B63E8 /* Debug */,
+				CB0427CD349CAAC11DF5E907 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4B308CDE4425964ABBA213D1 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3D8BCAFC632DE25091BF4C43 /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.6.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AFD29439CC5CF2B88F7285C8 /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3D8BCAFC632DE25091BF4C43 /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
+		};
+		EDC107EF516DD4704AB77A89 /* PdfDodoCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = PdfDodoCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6997B93D1E39E9580AA7BB22 /* Project object */;
+}
