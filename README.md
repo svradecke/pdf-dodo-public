@@ -145,11 +145,11 @@ App/
 Sources/PdfDodoCore/     Reine Logik ohne UI (Swift-Paket, testbar)
 Tests/PdfDodoCoreTests/  Unit-Tests
 Scripts/                 Build-Nummer, Icon, Installation, Test-PDF
-Docs/                    Screenshots
+Docs/                    Screenshots, Aufbau und Entscheidungen (ARCHITEKTUR.md)
 Samples/                 Testdokument
 ```
 
-Die eigentliche Darstellung übernimmt **PDFKit** (`PDFView`). Darüber liegt eine dünne SwiftUI-Schicht für Bedienung, Seitenleiste, Suche und Lesemodus. Die Seitenlogik (welche Seiten gehören zusammen, wie blättert man weiter) liegt bewusst in `PdfDodoCore` und ist unabhängig von PDFKit getestet.
+Die eigentliche Darstellung übernimmt **PDFKit** (`PDFView`). Darüber liegt eine dünne SwiftUI-Schicht für Bedienung, Seitenleiste, Suche und Lesemodus. Die Seitenlogik (welche Seiten gehören zusammen, wie blättert man weiter) liegt bewusst in `PdfDodoCore` und ist unabhängig von PDFKit getestet. Entscheidungen: `Docs/ARCHITEKTUR.md`.
 
 ## Bewusste Grenzen
 
